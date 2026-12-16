@@ -4,4 +4,5 @@ Welcome to the Iris-Z for Forge Neo wiki. Installation and usage are in the [REA
 
 ## Pages
 
+- [Iris-Z on reForge](reForge) - setup, depth and how it compares with Forge Neo
 - [Changelog](Changelog) - what each version brought
